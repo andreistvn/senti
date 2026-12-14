@@ -100,7 +100,7 @@ export default function Dashboard() {
         </div>
       )}
 
-      <div className="flex-1 p-5 space-y-4 overflow-auto max-w-[1800px] mx-auto w-full">
+      <div className="flex-1 p-4 space-y-4 overflow-auto w-full">
 
         {/* Row 1: Status Cards */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
