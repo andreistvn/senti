@@ -100,7 +100,7 @@ export default function Dashboard() {
         </div>
       )}
 
-      <div className="flex-1 p-5 space-y-4 overflow-auto max-w-[1800px] mx-auto w-full">
+      <div className="flex-1 p-4 space-y-4 overflow-auto w-full">
 
         {/* Row 1: Status Cards */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
@@ -223,7 +223,7 @@ export default function Dashboard() {
           <div className="lg:col-span-2 bg-white border border-[#cccccc] flex flex-col">
             <div className="flex items-start justify-between gap-2 px-4 py-3 border-b border-[#cccccc] bg-[#f5f5f5]">
               <div>
-                <p className="text-[#0d1b3e] text-[10px] tracking-widest uppercase font-bold">Detection Log</p>
+                <p className="text-[#0F172A] text-sm tracking-widest font-bold">Detection Log</p>
                 <p className="text-[#888] text-[9px] tracking-wider mt-0.5">Real-time threat detection activity</p>
               </div>
               <InfoPopover panel="detectionLog" />
@@ -277,7 +277,7 @@ export default function Dashboard() {
             <div className="bg-white border border-[#cccccc] flex flex-col flex-1 min-h-0">
               <div className="flex items-center justify-between gap-2 px-4 py-3 border-b border-[#cccccc] bg-[#0d1b3e] shrink-0">
                 <div className="flex items-center gap-2">
-                  <span className="text-white text-[10px] tracking-widest uppercase font-bold">Tier-1 Blacklist</span>
+                  <span className="text-white text-sm tracking-widest font-bold">Tier-1 Blacklist</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <span className="text-[#8899bb] text-[10px] tracking-widest">
@@ -336,7 +336,7 @@ export default function Dashboard() {
 function PanelHeader({ title, panel }: { title: string; panel: PanelGuideId }) {
   return (
     <div className="flex items-center justify-between gap-2 px-4 py-3 border-b border-[#cccccc] bg-[#f5f5f5]">
-      <span className="text-[#0d1b3e] text-[10px] tracking-widest uppercase font-bold">{title}</span>
+      <span className="text-[#0F172A] text-sm tracking-widest font-bold">{title}</span>
       <InfoPopover panel={panel} />
     </div>
   );
